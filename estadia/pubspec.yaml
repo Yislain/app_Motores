@@ -1,0 +1,43 @@
+name: estadia
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  # Rango seguro para Dart 3.x y paquetes actuales
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Si NO usas Firebase aún, es mejor comentar o quitar estas líneas.
+  # Si sí lo usas, avísame y te paso las versiones compatibles.
+  # firebase_core: ^2.0.0
+  # cloud_firestore: ^4.0.0
+
+  mobile_scanner: ^3.0.0
+
+  # Necesarias para el export/compartir PDF implementado
+  pdf: ^3.11.1
+  printing: ^5.13.4
+
+  provider: ^6.0.0
+  qr_flutter: ^4.0.0
+  path_provider: ^2.1.1
+  share_plus: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/motorCA.jpg
+    - assets/images/motor.png
